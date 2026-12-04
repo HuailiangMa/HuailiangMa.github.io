@@ -49,7 +49,7 @@ I received my B.Eng. in Automation from the **School of Control Science and Engi
   <p>
     Li, X.<sup>*</sup>, Zheng, Y.<sup>*</sup>, Gu, S.<sup>*</sup>, <strong>Ma, H.<sup>*</sup></strong>, Yu, F., Zheng, Y., et al.<br>
     <em>Latent Action as Intention Enables Efficient Future Imagination for World Action Models.</em><br>
-    <strong>Under review.</strong> <span class="publication-note"><sup>*</sup>Equal contribution.</span>
+    <strong>Accepted at AAAI 2027.</strong> <a href="https://getterupper.github.io/LAWA/" target="_blank" rel="noopener noreferrer">Project Page</a> <span class="publication-note"><sup>*</sup>Equal contribution.</span>
   </p>
 </div>
 
