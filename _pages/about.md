@@ -69,7 +69,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
   <p>
     He, M., Song, A., Wu, H., <strong>Ma, H.</strong>, Li, M., Deng, S.<br>
     <a href="https://doi.org/10.1109/LRA.2026.3746124" target="_blank" rel="noopener noreferrer"><em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em></a><br>
-    <strong>IEEE Robotics and Automation Letters (RA-L)</strong>, 11(12), 14220–14227, 2026.
+    <strong>IEEE Robotics and Automation Letters (RA-L)</strong>, 2026. <strong>Accepted.</strong>
   </p>
 </div>
 
