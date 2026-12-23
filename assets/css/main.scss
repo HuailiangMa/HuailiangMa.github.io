@@ -84,7 +84,7 @@ body,
 .publication {
   display: flex;
   gap: 16px;
-  align-items: flex-start;
+  align-items: center;
   margin-bottom: 18px;
 }
 
@@ -103,6 +103,39 @@ body,
 
 .publication-note {
   font-size: 0.85em;
+}
+
+.page__content .publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25em 1.15em;
+  margin-top: 0.25em;
+  font-size: 0.88em;
+  line-height: 1.4;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    min-height: 24px;
+    color: #196b80;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+
+    &:hover,
+    &:focus-visible {
+      color: #104c60;
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
+    }
+  }
+
+  svg {
+    width: 1.08em;
+    height: 1.08em;
+    flex: none;
+  }
 }
 
 .page__content h2 {

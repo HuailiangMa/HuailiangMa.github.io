@@ -44,7 +44,8 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
   <p>
     <strong>Ma, H.</strong>, Li, Y., Zhao, Z., Wang, X., Li, M., Guo, X., Zhu, L., Song, A., Lu, C., Sun, J.<br>
     <em>ObjDream: Guiding Vision-Language-Action Models with Object-Level Understanding and Future State Prediction.</em><br>
-    <strong>Under review.</strong> <a href="https://huailiangma.github.io/objdream/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer">Project Page</a>
+    <strong>Under review.</strong>
+    {% include publication-links.html name="ObjDream" paper="https://arxiv.org/abs/2610.20223" project="https://huailiangma.github.io/objdream/" %}
   </p>
 </div>
 
@@ -53,7 +54,8 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
   <p>
     Li, X.<sup>*</sup>, Zheng, Y.<sup>*</sup>, Gu, S.<sup>*</sup>, <strong>Ma, H.<sup>*</sup></strong>, Yu, F., Zheng, Y., et al.<br>
     <em>Latent Action as Intention Enables Efficient Future Imagination for World Action Models.</em><br>
-    <strong>Accepted at AAAI 2027.</strong> <a href="https://getterupper.github.io/LAWA/" target="_blank" rel="noopener noreferrer">Project Page</a> <span class="publication-note"><sup>*</sup>Equal contribution.</span>
+    <strong>Accepted at AAAI 2027.</strong> <span class="publication-note"><sup>*</sup>Equal contribution.</span>
+    {% include publication-links.html name="LAWA" paper="https://arxiv.org/abs/2608.24882" project="https://getterupper.github.io/LAWA/" %}
   </p>
 </div>
 
@@ -66,12 +68,13 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
   </p>
 </div>
 
-<div class="publication" style="align-items: center;">
+<div class="publication">
   <img src="/images/HandSSR.png?v=gestures" width="894" height="652" alt="HandSSR mapping three human gestures to the L20, Allegro, and Shadow robot hands" loading="lazy">
   <p>
     He, M., Song, A., Wu, H., <strong>Ma, H.</strong>, Li, M., Deng, S.<br>
-    <a href="https://doi.org/10.1109/LRA.2026.3746124" target="_blank" rel="noopener noreferrer"><em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em></a><br>
+    <em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em><br>
     <strong>IEEE Robotics and Automation Letters (RA-L)</strong>, 2026. <strong>Accepted.</strong>
+    {% include publication-links.html name="HandSSR" paper="https://ieeexplore.ieee.org/document/11746011/" %}
   </p>
 </div>
 
@@ -79,8 +82,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
   <img src="/images/AutoTrialGen.jpg" alt="AutoTrialGen" loading="lazy">
   <p>
     <strong>Ma, H.</strong>, Song, A., He, M., Yan, Y., Li, M., Wei, L., et al.<br>
-    <a href="/autotrialgen/"><em>AutoTrialGen: Automated Data Generation from Few Human Demonstrations via Trajectory Annotation and Simulation Trials.</em></a><br>
+    <em>AutoTrialGen: Automated Data Generation from Few Human Demonstrations via Trajectory Annotation and Simulation Trials.</em><br>
     <strong>IEEE Robotics and Automation Letters (RA-L)</strong>, 2026. <strong>Accepted.</strong>
+    {% include publication-links.html name="AutoTrialGen" paper="https://ieeexplore.ieee.org/document/11457587/" project="https://huailiangma.github.io/autotrialgen/" %}
   </p>
 </div>
 
@@ -90,6 +94,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
     <strong>Ma, H.</strong>, Song, A., Xu, B., et al.<br>
     <em>SkillComposer: Automated Segmentation and Robot Skill Composition for Scalable Data Generation.</em><br>
     <strong>International Conference on Bio-inspired System and Robotics (ICBSR 2026)</strong>, 2026. <strong>Accepted.</strong>
+    {% include publication-links.html name="SkillComposer" paper="https://link.springer.com/chapter/10.1007/978-981-92-3082-2_29" %}
   </p>
 </div>
 
@@ -99,6 +104,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
     <strong>Ma, H.</strong>, Song, A., Li, J., Zhang, G., et al.<br>
     <em>Legged Odometry Based on Fusion of Leg Kinematics and IMU Information in a Humanoid Robot.</em><br>
     <strong>Biomimetic Intelligence and Robotics</strong>, 2025. <strong>Accepted.</strong>
+    {% include publication-links.html name="Legged Odometry" paper="https://www.sciencedirect.com/science/article/pii/S2667379724000548" %}
   </p>
 </div>
 
@@ -108,6 +114,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
     He, M., Song, A., Yan, Y., <strong>Ma, H.</strong>, et al.<br>
     <em>A Multimodal Shared Telerobotic System of Three-arm Space Robot for Extravehicular Activities.</em><br>
     <strong>Proceedings of the 23rd IFAC Symposium on Automatic Control in Aerospace (ACA 2025)</strong>, Harbin, China, 2025. <strong>Accepted.</strong>
+    {% include publication-links.html name="Three-arm Space Robot" paper="https://www.sciencedirect.com/science/article/abs/pii/S2405896325022426" %}
   </p>
 </div>
 
