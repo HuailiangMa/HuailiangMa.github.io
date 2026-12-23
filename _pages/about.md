@@ -20,6 +20,8 @@ I work on embodied intelligence and robot learning, with a focus on robotic mani
 
 I earned my B.Eng. in Automation from the School of Control Science and Engineering at **Shandong University** under the supervision of Prof. Guoteng Zhang.
 
+<strong><em><u>I’m actively seeking internships in embodied AI or large language models (LLMs). If you know of a suitable opening, I’d love to hear from you at <a href="mailto:huailiangma@163.com">huailiangma@163.com</a>.</u></em></strong>
+
 ## Education
 
 - **2024 - Present**, Ph.D. Student, Southeast University & Shanghai Innovation Institute
