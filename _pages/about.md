@@ -66,8 +66,8 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
   </p>
 </div>
 
-<div class="publication">
-  <img src="/images/HandSSR.png" alt="HandSSR training pipeline and examples of human gestures mapped to the L20, Allegro, and Shadow robot hands" loading="lazy">
+<div class="publication" style="align-items: center;">
+  <img src="/images/HandSSR.png?v=gestures" width="894" height="652" alt="HandSSR mapping three human gestures to the L20, Allegro, and Shadow robot hands" loading="lazy">
   <p>
     He, M., Song, A., Wu, H., <strong>Ma, H.</strong>, Li, M., Deng, S.<br>
     <a href="https://doi.org/10.1109/LRA.2026.3746124" target="_blank" rel="noopener noreferrer"><em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em></a><br>
