@@ -85,7 +85,12 @@ body,
   display: flex;
   gap: 16px;
   align-items: center;
-  margin-bottom: 18px;
+}
+
+.publication + .publication {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #e5eaee;
 }
 
 .publication > img {
@@ -170,7 +175,6 @@ body,
   .publication {
     flex-direction: column;
     gap: 10px;
-    margin-bottom: 28px;
   }
 
   .publication > img {
