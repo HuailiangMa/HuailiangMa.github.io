@@ -109,7 +109,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/Three_arms.jpg" alt="Three-arm space robot" loading="lazy">
+  <img src="/images/three-arm-platform.png" width="648" height="336" alt="Three-arm robot platform with labeled cameras, force and torque sensor, and gripper" loading="lazy">
   <p>
     He, M., Song, A., Yan, Y., <strong>Ma, H.</strong>, et al.<br>
     <em>A Multimodal Shared Telerobotic System of Three-arm Space Robot for Extravehicular Activities.</em><br>
