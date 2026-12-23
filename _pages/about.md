@@ -112,8 +112,6 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 ## Academic Links
 
 - [Google Scholar](https://scholar.google.com.hk/citations?hl=zh-CN&user=HsrhHWIAAAAJ)
-- [GitHub](https://github.com/HuailiangMa)
-- [ORCID](https://orcid.org/my-orcid?orcid=0009-0005-5370-0101)
 
 ## Visitor Map
 

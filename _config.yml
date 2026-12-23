@@ -35,7 +35,7 @@ author:
   googlescholar    : "https://scholar.google.com.hk/citations?hl=zh-CN&user=HsrhHWIAAAAJ"
   inspire-hep      :
   impactstory      :
-  orcid            : "https://orcid.org/my-orcid?orcid=0009-0005-5370-0101"
+  orcid            :
   semantic         :
   pubmed           : 
   researchgate     :
@@ -45,7 +45,7 @@ author:
   bitbucket        :
   codepen          :
   dribbble         :
-  github           : "https://github.com/HuailiangMa"
+  github           :
   kaggle           :
   stackoverflow    :
 
@@ -74,7 +74,7 @@ author:
   wikipedia        :
   xing             :
   youtube          :
-  zhihu            : "https://blog.csdn.net/qq_53186375"
+  zhihu            :
 
 # Publication Category
 publication_category:
@@ -141,9 +141,7 @@ social:
   type                   : Person
   name                   : "Huailiang Ma"
   links:
-    - "https://github.com/HuailiangMa"
     - "https://scholar.google.com.hk/citations?user=HsrhHWIAAAAJ"
-    - "https://orcid.org/0009-0005-5370-0101"
 
 # Analytics
 analytics:
