@@ -2,7 +2,7 @@
 permalink: /
 title: "Homepage"
 seo_title: "GitHub Pages - Huailiang Ma"
-last_modified_at: 2026-10-17
+last_modified_at: 2026-12-23
 description: "Huailiang Ma is a Ph.D. student at Southeast University, jointly trained at Shanghai Innovation Institute. His research focuses on embodied intelligence, world models, and vision-language-action models."
 author_profile: true
 redirect_from:
@@ -14,9 +14,11 @@ redirect_from:
 
 ## Biography
 
-I am **Huailiang Ma**, a student in the combined M.S./Ph.D. program at **Southeast University**, with joint research training at **Shanghai Innovation Institute**. My research focuses on **embodied intelligence and robot learning**, particularly **world models**, **vision-language-action (VLA) models**, robot data generation, and robotic manipulation.
+I'm **Huailiang Ma**, a graduate student in the combined M.S./Ph.D. program at **Southeast University**, where I'm advised by Prof. Aiguo Song and Prof. Lifeng Zhu. I also conduct research at the **Shanghai Innovation Institute** through a joint training program.
 
-I received my B.Eng. in Automation from the **School of Control Science and Engineering at Shandong University**, where I was advised by **Prof. Guoteng Zhang**. My graduate advisors are **Prof. Aiguo Song** and **Prof. Lifeng Zhu**.
+I work on embodied intelligence and robot learning, with a focus on robotic manipulation. My research explores how **world models** can help **vision-language-action (VLA) models** choose actions by predicting their outcomes. I also develop methods for generating robot training data from a few human demonstrations.
+
+I earned my B.Eng. in Automation from the School of Control Science and Engineering at **Shandong University** under the supervision of Prof. Guoteng Zhang.
 
 ## Education
 
@@ -59,6 +61,15 @@ I received my B.Eng. in Automation from the **School of Control Science and Engi
     Anonymous authors.<br>
     <em>Compact and Robust Robot Policies.</em><br>
     <strong>Under review.</strong>
+  </p>
+</div>
+
+<div class="publication">
+  <img src="/images/HandSSR.png" alt="HandSSR training pipeline and examples of human gestures mapped to the L20, Allegro, and Shadow robot hands" loading="lazy">
+  <p>
+    He, M., Song, A., Wu, H., <strong>Ma, H.</strong>, Li, M., Deng, S.<br>
+    <a href="https://doi.org/10.1109/LRA.2026.3746124" target="_blank" rel="noopener noreferrer"><em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em></a><br>
+    <strong>IEEE Robotics and Automation Letters (RA-L)</strong>, 11(12), 14220–14227, 2026.
   </p>
 </div>
 
