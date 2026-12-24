@@ -40,7 +40,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 ## Selected Publications
 
 <div class="publication">
-  <img src="/objdream/assets/overview.png" alt="Overview of ObjDream's object-level vision-language-action framework" loading="lazy">
+  {% include publication-figure.html id="objdream" src="/objdream/assets/overview.png" width="2159" height="944" alt="ObjDream's object-level vision-language-action framework" %}
   <p>
     <strong>Ma, H.</strong>, Li, Y., Zhao, Z., Wang, X., Li, M., Guo, X., Zhu, L., Song, A., Lu, C., Sun, J.<br>
     <em>ObjDream: Guiding Vision-Language-Action Models with Object-Level Understanding and Future State Prediction.</em><br>
@@ -50,7 +50,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/LAWA.png" alt="Overview of the LAWA architecture" loading="lazy">
+  {% include publication-figure.html id="lawa" src="/images/LAWA.png" width="1374" height="705" alt="LAWA architecture for latent action and robot action prediction" %}
   <p>
     Li, X.<sup>*</sup>, Zheng, Y.<sup>*</sup>, Gu, S.<sup>*</sup>, <strong>Ma, H.<sup>*</sup></strong>, Yu, F., Zheng, Y., et al.<br>
     <em>Latent Action as Intention Enables Efficient Future Imagination for World Action Models.</em><br>
@@ -60,7 +60,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/compact-robot-policies.png?v=20260926-concept" alt="AI-generated conceptual illustration of robust robot control" title="AI-generated concept illustration" loading="lazy">
+  {% include publication-figure.html id="policies" src="/images/compact-robot-policies.png?v=20260926-concept" width="1536" height="1024" alt="AI-generated conceptual illustration of robust robot control" %}
   <p>
     Anonymous authors.<br>
     <em>Compact and Robust Robot Policies.</em><br>
@@ -69,7 +69,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/HandSSR.png?v=gestures" width="894" height="652" alt="HandSSR mapping three human gestures to the L20, Allegro, and Shadow robot hands" loading="lazy">
+  {% include publication-figure.html id="handssr" src="/images/HandSSR.png?v=gestures" width="894" height="652" alt="HandSSR mapping three human gestures to the L20, Allegro, and Shadow robot hands" %}
   <p>
     He, M., Song, A., Wu, H., <strong>Ma, H.</strong>, Li, M., Deng, S.<br>
     <em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em><br>
@@ -79,7 +79,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/AutoTrialGen.jpg" alt="AutoTrialGen" loading="lazy">
+  {% include publication-figure.html id="autotrialgen" src="/autotrialgen/assets/figures/overview.png" width="1154" height="819" alt="AutoTrialGen transferring demonstrations between a real robot and simulation" %}
   <p>
     <strong>Ma, H.</strong>, Song, A., He, M., Yan, Y., Li, M., Wei, L., et al.<br>
     <em>AutoTrialGen: Automated Data Generation from Few Human Demonstrations via Trajectory Annotation and Simulation Trials.</em><br>
@@ -89,7 +89,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/SkillComposer.png" alt="SkillComposer" loading="lazy">
+  {% include publication-figure.html id="skillcomposer" src="/images/SkillComposer.png" width="2110" height="1068" alt="SkillComposer combining grasp, pour and place skills to generate demonstrations" %}
   <p>
     <strong>Ma, H.</strong>, Song, A., Xu, B., et al.<br>
     <em>SkillComposer: Automated Segmentation and Robot Skill Composition for Scalable Data Generation.</em><br>
@@ -99,7 +99,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/Odometry.png" alt="Humanoid robot odometry" loading="lazy">
+  {% include publication-figure.html id="odometry" src="/images/Odometry.png" width="1127" height="635" alt="Humanoid robot odometry experiment" %}
   <p>
     <strong>Ma, H.</strong>, Song, A., Li, J., Zhang, G., et al.<br>
     <em>Legged Odometry Based on Fusion of Leg Kinematics and IMU Information in a Humanoid Robot.</em><br>
@@ -109,7 +109,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  <img src="/images/three-arm-platform.png" width="648" height="336" alt="Three-arm robot platform with labeled cameras, force and torque sensor, and gripper" loading="lazy">
+  {% include publication-figure.html id="platform" src="/images/three-arm-platform.png" width="648" height="336" alt="Three-arm robot platform with labeled cameras, force and torque sensor, and gripper" %}
   <p>
     He, M., Song, A., Yan, Y., <strong>Ma, H.</strong>, et al.<br>
     <em>A Multimodal Shared Telerobotic System of Three-arm Space Robot for Extravehicular Activities.</em><br>
