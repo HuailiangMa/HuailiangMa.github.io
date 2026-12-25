@@ -88,7 +88,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 
 <div class="publication">
   <div class="publication-figure">
-    {% include publication-figure.html id="autotrialgen" src="/images/publications/autotrialgen-pipeline.png" width="1132" height="652" alt="AutoTrialGen trajectory generation and trial-and-error execution" %}
+    {% include publication-figure.html id="autotrialgen" src="/images/AutoTrialGen.jpg" width="852" height="480" alt="AutoTrialGen video opening with twelve robot manipulation scenes in a four-column grid" %}
   </div>
   <p>
     <strong>Ma, H.</strong>, Song, A., He, M., Yan, Y., Li, M., Wei, L., et al.<br>
