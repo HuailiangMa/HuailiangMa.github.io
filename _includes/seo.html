@@ -89,7 +89,7 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
-{% if site.social %}
+{% if site.social and page.url != "/" %}
   <script type="application/ld+json">
     {
       "@context" : "http://schema.org",
@@ -150,17 +150,41 @@
 <!-- end Open Graph protocol -->
 
 {% if page.url == "/" %}
-<meta property="og:image" content="{{ seo_url }}/images/profile-avatar.png">
-<meta property="og:image:alt" content="Huailiang Ma">
-<meta name="twitter:image" content="{{ seo_url }}/images/profile-avatar.png">
+{% assign home_url = seo_url | append: "/" %}
+{% assign person_id = home_url | append: "#person" %}
+{% assign avatar_url = site.author.avatar %}
+{% unless avatar_url contains "://" %}
+  {% assign avatar_url = avatar_url | prepend: "/images/" | prepend: base_path %}
+{% endunless %}
+<meta property="og:image" content="{{ avatar_url | escape }}">
+<meta property="og:image:alt" content="Huailiang Ma's fighter pilot cat avatar">
+<meta name="twitter:image" content="{{ avatar_url | escape }}">
+<meta name="twitter:image:alt" content="Huailiang Ma's fighter pilot cat avatar">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "GitHub Pages - Huailiang Ma",
-  "alternateName": "Huailiang Ma",
-  "url": {{ seo_url | append: "/" | jsonify }},
-  "author": {"@type": "Person", "name": "Huailiang Ma", "url": {{ seo_url | append: "/" | jsonify }}}
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": {{ page.seo_title | default: site.title | jsonify }},
+      "alternateName": {{ site.name | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "author": {"@id": {{ person_id | jsonify }}}
+    },
+    {
+      "@type": "ProfilePage",
+      "url": {{ home_url | jsonify }},
+      "primaryImageOfPage": {{ avatar_url | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "@id": {{ person_id | jsonify }},
+        "name": {{ site.author.name | jsonify }},
+        "url": {{ home_url | jsonify }},
+        "image": {{ avatar_url | jsonify }},
+        "sameAs": {{ site.social.links | jsonify }}
+      }
+    }
+  ]
 }
 </script>
 {% endif %}
