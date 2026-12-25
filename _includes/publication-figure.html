@@ -1,5 +1,3 @@
-<div class="publication-figure">
-  <a class="figure-{{ include.id }}" href="{{ include.src | escape }}" target="_blank" rel="noopener noreferrer" title="View full image" aria-label="View full image of {{ include.alt | escape }}">
-    <img src="{{ include.src | escape }}" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy">
-  </a>
-</div>
+<a class="figure-{{ include.id }}" href="{{ include.src | escape }}" target="_blank" rel="noopener noreferrer" title="View full image" aria-label="View full image of {{ include.alt | escape }}">
+  <img src="{{ include.src | escape }}" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy">
+</a>

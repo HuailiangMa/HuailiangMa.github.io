@@ -2,7 +2,7 @@
 permalink: /
 title: "Homepage"
 seo_title: "GitHub Pages - Huailiang Ma"
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 description: "Huailiang Ma is a Ph.D. student at Southeast University, jointly trained at Shanghai Innovation Institute. His research focuses on embodied intelligence, world models, and vision-language-action models."
 author_profile: true
 redirect_from:
@@ -40,7 +40,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 ## Selected Publications
 
 <div class="publication">
-  {% include publication-figure.html id="objdream" src="/objdream/assets/overview.png" width="2159" height="944" alt="ObjDream's object-level vision-language-action framework" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="objdream" src="/objdream/assets/framework.png" width="2159" height="1054" alt="ObjDream architecture with its object encoder and object-level dynamics model" %}
+  </div>
   <p>
     <strong>Ma, H.</strong>, Li, Y., Zhao, Z., Wang, X., Li, M., Guo, X., Zhu, L., Song, A., Lu, C., Sun, J.<br>
     <em>ObjDream: Guiding Vision-Language-Action Models with Object-Level Understanding and Future State Prediction.</em><br>
@@ -50,7 +52,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="lawa" src="/images/LAWA.png" width="1374" height="705" alt="LAWA architecture for latent action and robot action prediction" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="lawa" src="/images/LAWA.png" width="1374" height="705" alt="LAWA architecture for latent action and robot action prediction" %}
+  </div>
   <p>
     Li, X.<sup>*</sup>, Zheng, Y.<sup>*</sup>, Gu, S.<sup>*</sup>, <strong>Ma, H.<sup>*</sup></strong>, Yu, F., Zheng, Y., et al.<br>
     <em>Latent Action as Intention Enables Efficient Future Imagination for World Action Models.</em><br>
@@ -60,7 +64,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="policies" src="/images/compact-robot-policies.png?v=20260926-concept" width="1536" height="1024" alt="AI-generated conceptual illustration of robust robot control" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="policies" src="/images/compact-robot-policies.png?v=20260926-concept" width="1536" height="1024" alt="AI-generated conceptual illustration of robust robot control" %}
+  </div>
   <p>
     Anonymous authors.<br>
     <em>Compact and Robust Robot Policies.</em><br>
@@ -69,7 +75,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="handssr" src="/images/HandSSR.png?v=gestures" width="894" height="652" alt="HandSSR mapping three human gestures to the L20, Allegro, and Shadow robot hands" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="handssr" src="/images/publications/handssr-training.png" width="1130" height="680" alt="HandSSR training pipeline from motion capture to hand retargeting" %}
+  </div>
   <p>
     He, M., Song, A., Wu, H., <strong>Ma, H.</strong>, Li, M., Deng, S.<br>
     <em>HandSSR: Synergy- and Structure-Preserving Neural Retargeting for Dexterous Hand Teleoperation.</em><br>
@@ -79,7 +87,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="autotrialgen" src="/autotrialgen/assets/figures/overview.png" width="1154" height="819" alt="AutoTrialGen transferring demonstrations between a real robot and simulation" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="autotrialgen" src="/images/publications/autotrialgen-pipeline.png" width="1132" height="652" alt="AutoTrialGen trajectory generation and trial-and-error execution" %}
+  </div>
   <p>
     <strong>Ma, H.</strong>, Song, A., He, M., Yan, Y., Li, M., Wei, L., et al.<br>
     <em>AutoTrialGen: Automated Data Generation from Few Human Demonstrations via Trajectory Annotation and Simulation Trials.</em><br>
@@ -89,7 +99,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="skillcomposer" src="/images/SkillComposer.png" width="2110" height="1068" alt="SkillComposer combining grasp, pour and place skills to generate demonstrations" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="skillcomposer" src="/images/SkillComposer.png" width="2110" height="1068" alt="SkillComposer combining grasp, pour and place skills to generate demonstrations" %}
+  </div>
   <p>
     <strong>Ma, H.</strong>, Song, A., Xu, B., et al.<br>
     <em>SkillComposer: Automated Segmentation and Robot Skill Composition for Scalable Data Generation.</em><br>
@@ -99,7 +111,10 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="odometry" src="/images/Odometry.png" width="1127" height="635" alt="Humanoid robot odometry experiment" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="kinematics" src="/images/publications/odometry-fig1-kinematics.png" width="752" height="924" alt="Humanoid robot kinematics and coordinate frames" %}
+    {% include publication-figure.html id="simulation" src="/images/publications/odometry-fig2-simulation.png" width="575" height="697" alt="Walker2 in the Webots simulation" %}
+  </div>
   <p>
     <strong>Ma, H.</strong>, Song, A., Li, J., Zhang, G., et al.<br>
     <em>Legged Odometry Based on Fusion of Leg Kinematics and IMU Information in a Humanoid Robot.</em><br>
@@ -109,7 +124,9 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 </div>
 
 <div class="publication">
-  {% include publication-figure.html id="platform" src="/images/three-arm-platform.png" width="648" height="336" alt="Three-arm robot platform with labeled cameras, force and torque sensor, and gripper" %}
+  <div class="publication-figure">
+    {% include publication-figure.html id="platform" src="/images/publications/arms-fig5-platform.png" width="856" height="467" alt="Three-arm space robot experimental platform with labeled cameras, sensor and gripper" %}
+  </div>
   <p>
     He, M., Song, A., Yan, Y., <strong>Ma, H.</strong>, et al.<br>
     <em>A Multimodal Shared Telerobotic System of Three-arm Space Robot for Extravehicular Activities.</em><br>
