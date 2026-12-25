@@ -112,8 +112,7 @@ I earned my B.Eng. in Automation from the School of Control Science and Engineer
 
 <div class="publication">
   <div class="publication-figure">
-    {% include publication-figure.html id="kinematics" src="/images/publications/odometry-fig1-kinematics.png" width="752" height="924" alt="Humanoid robot kinematics and coordinate frames" %}
-    {% include publication-figure.html id="simulation" src="/images/publications/odometry-fig2-simulation.png" width="575" height="697" alt="Walker2 in the Webots simulation" %}
+    {% include publication-figure.html id="odometry" src="/images/Odometry.png" width="1127" height="635" alt="Humanoid robot walking experiment with the initial and final positions shown on a map" %}
   </div>
   <p>
     <strong>Ma, H.</strong>, Song, A., Li, J., Zhang, G., et al.<br>
